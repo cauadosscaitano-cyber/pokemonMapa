@@ -1,0 +1,28 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  background: #111;
+}
+
+#game {
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  background: #222; /* só pra testar */
+  overflow: hidden;
+}
+
+.pokemon {
+  width: 48px;
+  height: 48px;
+  position: absolute;
+  image-rendering: pixelated;
+}
+
+.predador {
+  filter: hue-rotate(0deg);
+}
+
+.presa {
+  filter: hue-rotate(120deg);
+}
